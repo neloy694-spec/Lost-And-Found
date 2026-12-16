@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Submit a Report — Lost and Found</title>
+  <meta name="description" content="Submit a Report on Lost and Found." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="submit">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Submit a Report</h1>
+        <p>Sign in to report a lost or found item. Officers review each report before it appears in public search results.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px">
+      <div class="container">
+
+        <!-- Shown when signed out -->
+        <div data-signed-out><div data-auth></div></div>
+
+        <!-- Shown when signed in -->
+        <div data-gate hidden>
+          <div class="card" style="max-width: 760px">
+            <form id="reportForm" class="form" novalidate>
+              <div class="radio-row" role="radiogroup" aria-label="Report type">
+                <label><input type="radio" name="type" value="lost" checked /><span>I lost something</span></label>
+                <label><input type="radio" name="type" value="found" /><span>I found something</span></label>
+              </div>
+
+              <label>Item name
+                <input type="text" name="name" placeholder="e.g. Black leather wallet" maxlength="80" required />
+              </label>
+
+              <div class="form-grid">
+                <label>Category
+                  <select name="category" required>
+                    <option value="">Choose a category</option>
+                    <option>Electronics</option>
+                    <option>Bags &amp; Wallets</option>
+                    <option>Keys</option>
+                    <option>Documents</option>
+                    <option>Clothing</option>
+                    <option>Jewellery</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+                <label>Date lost or found
+                  <input type="date" name="date" required />
+                </label>
+              </div>
+
+              <label>Location
+                <input type="text" name="location" placeholder="Where was it lost or found?" maxlength="120" required />
+              </label>
+
+              <label>Description
+                <textarea name="description" rows="4" placeholder="Colour, brand, marks, contents. Keep full serial numbers and ID details out of public text." required></textarea>
+              </label>
+
+              <label>Photo (optional)
+                <input type="file" name="photo" accept="image/*" />
+              </label>
+              <div id="photoPreview"></div>
+
+              <label>Private contact details (optional)
+                <input type="text" name="contact" placeholder="Phone or email. Only officers can see this." maxlength="120" />
+              </label>
+
+              <p class="form-error" role="alert"></p>
+              <div class="btn-row">
+                <button class="btn btn-primary" type="submit">Send for review</button>
+                <a class="btn btn-ghost" href="my-reports.html">My reports</a>
+              </div>
+            </form>
+          </div>
+
+          <div id="submitDone" class="card" style="max-width: 760px; margin-top: 20px" hidden></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lost and Found — Help items find their way home</title>
+  <meta name="description" content="Browse lost and found reports, prepare an item report, and learn how verified claims and safe collection work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Lost something? Let’s help you find it.</h1>
+          <p class="lead">A small act of kindness can bring something important back. Browse lost and found items, report what happened, and take the next step toward a safe reunion.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="submit-report.html">Report Lost Item</a>
+            <a class="btn btn-ghost" href="submit-report.html#found">Report Found Item</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://framerusercontent.com/images/BDRNIAqfZKy18AUtRfqaZ7ZJ0NY.jpg?width=1600&height=1067" alt="A laptop, watch, glasses and personal belongings on a desk" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="eyebrow">About Lost and Found</span>
+          <h2>Helping lost things find their people</h2>
+          <p class="lead">Lost and Found brings lost reports and found items into one place. Search by item, category, location and date, then follow a clear process for reporting and claiming.</p>
+          <a class="text-link" href="#steps">See how it works</a>
+          <div class="approach">
+            <h4>Our approach</h4>
+            <p>Admin review comes before public visibility. Private ownership proof comes before collection, helping turn a possible match into a confirmed handover.</p>
+          </div>
+        </div>
+        <div class="about-img reveal">
+          <img src="https://framerusercontent.com/images/sLUgA3ZvHOwnTcbXemXPdkKaWU.jpg?width=1400&height=870" alt="A student reading beside a camera and coffee in an autumn setting" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section section-soft" id="steps">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Steps</span>
+          <h2>From report to reunion</h2>
+        </div>
+        <div class="steps-grid">
+          <article class="step reveal">
+            <img src="https://framerusercontent.com/images/p0gPrHeyibnxTEFUsM336Fm32bQ.jpg?width=900&height=600" alt="" loading="lazy" />
+            <div class="step-body">
+              <span class="step-num">01</span>
+              <h3>Submit Report</h3>
+              <p class="sub">Report the details</p>
+              <p>Log in and report a lost or found item with photos, date, category, description and location.</p>
+            </div>
+          </article>
+          <article class="step reveal">
+            <img src="https://framerusercontent.com/images/DflKlPuaitW48zBFu5T542aws.jpg?width=900&height=600" alt="" loading="lazy" />
+            <div class="step-body">
+              <span class="step-num">02</span>
+              <h3>Admin Verification</h3>
+              <p class="sub">Review before publishing</p>
+              <p>Officers review each report for duplicates, fraudulent entries and inappropriate content before approval.</p>
+            </div>
+          </article>
+          <article class="step reveal">
+            <img src="https://framerusercontent.com/images/nkCOMdvvYprxHpC2leVl4RKTYL4.jpg?width=900&height=600" alt="" loading="lazy" />
+            <div class="step-body">
+              <span class="step-num">03</span>
+              <h3>Automated Matching</h3>
+              <p class="sub">Compare five parameters</p>
+              <p>Approved lost and found reports are compared using five weighted parameters to suggest potential matches.</p>
+            </div>
+          </article>
+          <article class="step reveal">
+            <img src="https://framerusercontent.com/images/cwzAOVbnkXUwxPmZGIXf2Ocdtg.jpg?width=700&height=526" alt="" loading="lazy" />
+            <div class="step-body">
+              <span class="step-num">04</span>
+              <h3>Secure Claim &amp; Handover</h3>
+              <p class="sub">Prove ownership, collect safely</p>
+              <p>Submit private ownership proof. An officer validates the item and confirms handover before resolving the report.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="scoring reveal">
+          <h4>Match scoring</h4>
+          <div class="score-bars">
+            <div class="score-bar"><span>Name <b>35%</b></span><i><b style="width:35%"></b></i></div>
+            <div class="score-bar"><span>Category <b>20%</b></span><i><b style="width:20%"></b></i></div>
+            <div class="score-bar"><span>Description <b>20%</b></span><i><b style="width:20%"></b></i></div>
+            <div class="score-bar"><span>Location <b>15%</b></span><i><b style="width:15%"></b></i></div>
+            <div class="score-bar"><span>Date <b>10%</b></span><i><b style="width:10%"></b></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sign in -->
+    <section class="section signin-section" id="signin">
+      <div class="container">
+        <div class="grid">
+          <div class="reveal">
+            <h2>Lost something? Found something?</h2>
+            <p class="lead">Report it, find a possible match, and help an item make its way home.</p>
+          </div>
+          <div class="reveal" data-auth></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse -->
+    <section class="section section-soft" id="items">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Browse lost and found items</h2>
+          <p class="lead">Search approved reports by item name, category, location and date.</p>
+        </div>
+        <div data-browse data-type="all" data-tabs></div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Item Categories</span>
+          <h2>What are you looking for?</h2>
+        </div>
+        <div class="cat-grid">
+          <a class="cat reveal" href="#items" data-cat="Electronics"><strong>Electronics</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Bags & Wallets"><strong>Bags &amp; Wallets</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Keys"><strong>Keys</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Documents"><strong>Documents</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Clothing"><strong>Clothing</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Jewellery"><strong>Jewellery</strong><span>Browse reports →</span></a>
+          <a class="cat reveal" href="#items" data-cat="Other"><strong>Other</strong><span>Browse reports →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safe claims -->
+    <section class="section section-soft" id="safe-collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Safe Claims &amp; Collection</span>
+          <h2>A careful handover, a confident reunion</h2>
+        </div>
+        <div class="safe-grid">
+          <div class="check-card reveal">
+            <h3>Your collection checklist</h3>
+            <ul class="check-list ticks">
+              <li>Keep unique identifying details private</li>
+              <li>Prepare a receipt, serial number or other proof</li>
+              <li>Let an officer review your claim</li>
+              <li>Confirm collection with the admin</li>
+              <li>Resolve the report after handover</li>
+            </ul>
+          </div>
+          <div class="check-card reveal">
+            <h3>Questions worth asking</h3>
+            <ul class="check-list qs">
+              <li>Does this item match my report?</li>
+              <li>What proof can I provide privately?</li>
+              <li>Has an officer checked the item?</li>
+              <li>Where will collection take place?</li>
+              <li>Has the handover been confirmed?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>A few things you might be wondering</h2>
+        </div>
+
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">How do I report a lost or found item?</button>
+          <div class="faq-a"><p>Sign in, open Submit a Report and choose Lost or Found. Add the item name, category, description, date, location and an optional photo. An officer reviews the report before it appears in public search.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">How do I search for my item?</button>
+          <div class="faq-a"><p>Use Browse lost and found items. Search by item name or report ID, then narrow the results with category, location and date. Only approved reports are shown.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Why does an admin review reports?</button>
+          <div class="faq-a"><p>Officers check each report for duplicates, fraudulent entries and inappropriate content, so the public list stays safe and trustworthy.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">Does a high match score prove ownership?</button>
+          <div class="faq-a"><p>No. The score only suggests a possible match using Name 35%, Category 20%, Description 20%, Location 15% and Date 10%. Ownership is confirmed only after an officer validates your private proof.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">How will I claim and collect an item?</button>
+          <div class="faq-a"><p>Submit a private claim with your ownership proof. After officer approval, collection is by appointment. Sameu confirms the location and time by email, and the report is resolved once the handover is confirmed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-soft" id="contact">
+      <div class="container help-grid">
+        <div class="reveal">
+          <h2>Need a hand?</h2>
+          <p class="lead">Contact Sameu for help with reports, claims and collection in Bangladesh. Include your report or claim reference; never send your password.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#faq">Read the FAQ</a>
+            <a class="mail-link" href="mailto:shahariyasameu22704@gmail.com">shahariyasameu22704@gmail.com</a>
+          </div>
+        </div>
+        <div class="card reveal">
+          <h3>Collection by appointment</h3>
+          <p class="muted" style="margin:0">By appointment after officer approval. Sameu will confirm the location and time by email before you travel.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/browse.js"></script>
+  <script src="js/home.js"></script>
+  <script>
+    // Category cards: pre-select the category filter in the browse section
+    document.querySelectorAll("[data-cat]").forEach((a) =>
+      a.addEventListener("click", () => {
+        const sel = document.querySelector("#items select[name=category]");
+        if (!sel) return;
+        sel.value = a.dataset.cat;
+        sel.dispatchEvent(new Event("input", { bubbles: true }));
+      })
+    );
+  </script>
+</body>
+</html>
